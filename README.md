@@ -1,0 +1,2 @@
+# design-and-analysis-of-robotic-arm-for-efficient-pick-and-place-operation-using-image-processing
+The project designs a robotic arm that uses image processing to detect and pick objects automatically. A camera captures images, and algorithms identify object position and shape. An Arduino controls the arm to pick and place items accurately, improving efficiency, reducing human effort, and enabling smart automation.
